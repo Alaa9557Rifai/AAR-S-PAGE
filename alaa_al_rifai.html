@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alaa Al Rifai | Overseas Business &amp; Market Operations</title>
+    <meta name="description" content="Alaa Al Rifai — Commercial Operations &amp; Overseas Business Professional bridging China, Türkiye, and MENA markets. Trilingual in Arabic, English, and Mandarin Chinese." />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, Noto Sans SC, Noto Sans Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#080D1A',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        brand: {
+                            teal: '#0F766E',
+                            tealLight: '#14B8A6',
+                            gold: '#B45309',
+                            goldSoft: '#FEF3C7',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', '"Inter"', '"Noto Sans SC"', 'sans-serif'],
+                        arabic: ['"Noto Sans Arabic"', '"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Minimal Utility Styles for Typography, Scroll Reveal, SVG Animation, and Clean Print Layout -->
+    <style>
+        html[lang="ar"] body {
+            font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+        }
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+        }
+        html[lang="zh-CN"] body {
+            font-family: 'Inter', 'Noto Sans SC', system-ui, sans-serif;
+        }
+
+        /* Subtle scroll reveal transitions */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Trade route SVG flow animation */
+        @keyframes dashFlow {
+            to {
+                stroke-dashoffset: -28;
+            }
+        }
+        .trade-arc {
+            stroke-dasharray: 6 8;
+            animation: dashFlow 2.6s linear infinite;
+        }
+
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); opacity: 0.75; }
+            70% { transform: scale(1.9); opacity: 0; }
+            100% { transform: scale(1.9); opacity: 0; }
+        }
+        .pin-pulse {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+
+        /* Clean Executive Print Stylesheet */
+        @media print {
+            header, .no-print, #toast-container {
+                display: none !important;
+            }
+            body {
+                background: #FFFFFF !important;
+                color: #0F172A !important;
+                font-size: 11pt;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            section {
+                padding-top: 1.25rem !important;
+                padding-bottom: 1.25rem !important;
+                break-inside: avoid;
+            }
+            .print-dark-reset {
+                background: #F8FAFC !important;
+                color: #0F172A !important;
+                border: 1px solid #CBD5E1 !important;
+            }
+            .print-dark-reset * {
+                color: #0F172A !important;
+            }
+            a {
+                text-decoration: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-700 selection:text-white overflow-x-hidden">
+
+    <!-- ==================== STICKY HEADER & TRILINGUAL SWITCHER ==================== -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-18 gap-3">
+                <!-- Brand Identity -->
+                <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+                    <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center font-bold text-sm tracking-tight shadow-sm group-hover:bg-teal-700 transition-colors">
+                        AR
+                    </div>
+                    <div class="leading-tight">
+                        <div class="font-bold text-navy-900 text-sm sm:text-base tracking-tight flex items-center gap-1.5">
+                            <span>Alaa Al Rifai</span>
+                            <span class="hidden sm:inline text-xs font-medium text-amber-700 font-arabic">علاء الرفاعي</span>
+                        </div>
+                        <div class="text-[11px] text-slate-500 font-medium truncate max-w-[140px] sm:max-w-none" data-i18n="nav_subtitle">
+                            海外业务与市场运营
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600">
+                    <a href="#languages" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_languages">三语优势</a>
+                    <a href="#footprint" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_footprint">出海版图</a>
+                    <a href="#achievements" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_achievements">核心战绩</a>
+                    <a href="#experience" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_experience">工作履历</a>
+                    <a href="#education" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_education">教育与技能</a>
+                    <a href="#contact" class="px-3 py-2 rounded-lg hover:text-navy-900 hover:bg-slate-100 transition-colors" data-i18n="nav_contact">联系我</a>
+                </nav>
+
+                <!-- Right Controls: Live Trilingual Toggle + Mobile Menu Button -->
+                <div class="flex items-center gap-2">
+                    <!-- Trilingual Toggle Pill -->
+                    <div class="inline-flex items-center p-1 rounded-xl bg-slate-100 border border-slate-200/90 shadow-inner" role="group" aria-label="Language Switcher">
+                        <button type="button" onclick="setLanguage('zh')" data-lang-btn="zh"
+                            class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer">
+                            中文
+                        </button>
+                        <button type="button" onclick="setLanguage('en')" data-lang-btn="en"
+                            class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer">
+                            EN
+                        </button>
+                        <button type="button" onclick="setLanguage('ar')" data-lang-btn="ar"
+                            class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer font-arabic">
+                            العربية
+                        </button>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation"
+                        class="lg:hidden p-2 rounded-xl text-slate-600 hover:text-navy-900 hover:bg-slate-100 border border-slate-200/70 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-100">
+                <div class="grid grid-cols-2 gap-1.5 text-sm font-medium text-slate-700">
+                    <a href="#languages" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100" data-i18n="nav_languages">三语优势</a>
+                    <a href="#footprint" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100" data-i18n="nav_footprint">出海版图</a>
+                    <a href="#achievements" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100" data-i18n="nav_achievements">核心战绩</a>
+                    <a href="#experience" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100" data-i18n="nav_experience">工作履历</a>
+                    <a href="#education" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-slate-100" data-i18n="nav_education">教育与技能</a>
+                    <a href="#contact" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl bg-teal-50 text-teal-800 font-semibold" data-i18n="nav_contact">联系我</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ==================== 1. HERO SECTION ==================== -->
+        <section class="relative pt-10 pb-14 sm:pt-16 sm:pb-20 overflow-hidden">
+            <!-- Subtle decorative radial background accents -->
+            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                <div class="absolute -top-24 -end-24 w-96 h-96 rounded-full bg-teal-100/50 blur-3xl"></div>
+                <div class="absolute top-1/2 -start-24 w-80 h-80 rounded-full bg-amber-100/40 blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                    <!-- Left Column: Positioning, Headline, Profile & CTAs -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- Status Badge -->
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/80 text-teal-800 text-xs sm:text-sm font-semibold shadow-sm">
+                            <span class="relative flex h-2 w-2">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-500 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-teal-600"></span>
+                            </span>
+                            <span data-i18n="hero_badge">寻求海外业务与中东—中国市场运营机会</span>
+                        </div>
+
+                        <!-- Name + Arabic Accent + Main Headline -->
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-navy-900">
+                                    Alaa Al Rifai
+                                </h1>
+                                <span class="text-xl sm:text-2xl font-bold text-amber-700 font-arabic">علاء الرفاعي</span>
+                            </div>
+                            <p class="text-lg sm:text-2xl font-bold text-teal-800 leading-snug" data-i18n="hero_headline">
+                                链接中国、土耳其与中东市场的跨国商业运营专家
+                            </p>
+                        </div>
+
+                        <!-- Exact Factual Profile Summary -->
+                        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_summary">
+                            拥有国际贸易学经济学硕士学位，兼具中国、土耳其与叙利亚三地商业运营实战经验。曾主导本土市场营销、销售团队管理及品牌跨城扩张，擅长以客户反馈与市场分析驱动业务决策。
+                        </p>
+
+                        <!-- Location & Quick Info Bar -->
+                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600 pt-1">
+                            <span class="inline-flex items-center gap-1.5 font-medium">
+                                <svg class="w-4 h-4 text-teal-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span data-i18n="location_text">中国 · 北京 / 深圳</span>
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 font-medium">
+                                <svg class="w-4 h-4 text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                                </svg>
+                                <span data-i18n="hero_lang_inline">阿拉伯语（母语） · 英语（专业流利） · 中文（中级）</span>
+                            </span>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-wrap items-center gap-3 pt-2 no-print">
+                            <a href="#contact"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-navy-900 hover:bg-teal-800 text-white text-sm font-semibold shadow-sm hover:shadow transition-all">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span data-i18n="cta_contact">联系我</span>
+                            </a>
+                            <button type="button" onclick="window.print()"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 text-navy-900 border border-slate-300 text-sm font-semibold shadow-sm transition-all cursor-pointer">
+                                <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                                </svg>
+                                <span data-i18n="cta_print">打印 / 保存 PDF</span>
+                            </button>
+                            <a href="#languages"
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200/80 text-sm font-semibold transition-all">
+                                <span data-i18n="cta_trilingual">体验三语切换</span>
+                                <span aria-hidden="true" class="rtl:rotate-180 inline-block">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Regional Trade Corridor Visual -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-navy-900 rounded-2xl p-5 sm:p-6 text-white shadow-xl border border-slate-800 relative overflow-hidden print-dark-reset">
+                            <!-- Corridor Header -->
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-wider text-teal-400 font-semibold" data-i18n="corridor_kicker">跨国业务走廊</div>
+                                    <h2 class="text-base font-bold text-white" data-i18n="corridor_title">叙利亚 ↔ 土耳其 ↔ 中国</h2>
+                                </div>
+                                <span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700" data-i18n="corridor_hint">点击节点查看</span>
+                            </div>
+
+                            <!-- Stylized SVG Map Corridor (Fixed LTR for geographical orientation: West -> East) -->
+                            <div dir="ltr" class="relative bg-navy-950/80 rounded-xl border border-slate-800/90 p-3 mb-4">
+                                <svg viewBox="0 0 420 205" class="w-full h-auto select-none" role="img" aria-label="Regional Trade Corridor: Damascus, Istanbul, Beijing and Shenzhen">
+                                    <defs>
+                                        <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#D97706" />
+                                            <stop offset="50%" stop-color="#14B8A6" />
+                                            <stop offset="100%" stop-color="#38BDF8" />
+                                        </linearGradient>
+                                        <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+                                            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1" />
+                                        </pattern>
+                                    </defs>
+
+                                    <!-- Subtle Coordinate Grid -->
+                                    <rect width="420" height="205" fill="url(#gridPattern)" rx="8" />
+
+                                    <!-- Abstract Regional Silhouettes (Subtle Stylized Contours) -->
+                                    <path d="M 35 125 Q 65 95 110 110 Q 130 135 100 165 Q 55 170 35 125 Z" fill="rgba(217,119,6,0.08)" stroke="rgba(217,119,6,0.22)" stroke-width="1" />
+                                    <path d="M 110 55 Q 165 40 215 65 Q 200 100 140 95 Q 105 85 110 55 Z" fill="rgba(20,184,166,0.09)" stroke="rgba(20,184,166,0.25)" stroke-width="1" />
+                                    <path d="M 285 45 Q 355 30 395 85 Q 405 145 350 175 Q 290 165 280 110 Z" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.24)" stroke-width="1" />
+
+                                    <!-- Animated Trade Arcs -->
+                                    <!-- Damascus -> Istanbul -->
+                                    <path d="M 85 135 Q 112 95 155 74" fill="none" stroke="url(#routeGrad)" stroke-width="2.2" class="trade-arc" />
+                                    <!-- Istanbul -> Beijing -->
+                                    <path d="M 155 74 Q 255 28 345 78" fill="none" stroke="url(#routeGrad)" stroke-width="2.4" class="trade-arc" />
+                                    <!-- Beijing <-> Shenzhen (Expansion Route) -->
+                                    <path d="M 345 78 Q 368 115 342 150" fill="none" stroke="#14B8A6" stroke-width="2.2" class="trade-arc" />
+                                    <!-- Direct MENA - China Link -->
+                                    <path d="M 85 135 Q 215 175 342 150" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.3" stroke-dasharray="3 5" />
+
+                                    <!-- Pin 1: Damascus, Syria -->
+                                    <g class="cursor-pointer group" onclick="selectCorridorPin('syria')" id="svg-pin-syria">
+                                        <circle cx="85" cy="135" r="10" fill="#D97706" opacity="0.25" class="pin-pulse" />
+                                        <circle cx="85" cy="135" r="6" fill="#F59E0B" stroke="#080D1A" stroke-width="2" />
+                                        <text x="85" y="160" text-anchor="middle" fill="#FDE68A" font-size="11" font-weight="700">Damascus</text>
+                                        <text x="85" y="173" text-anchor="middle" fill="#94A3B8" font-size="9">Syria · 2016–2018</text>
+                                    </g>
+
+                                    <!-- Pin 2: Istanbul, Türkiye -->
+                                    <g class="cursor-pointer group" onclick="selectCorridorPin('turkiye')" id="svg-pin-turkiye">
+                                        <circle cx="155" cy="74" r="10" fill="#14B8A6" opacity="0.25" class="pin-pulse" />
+                                        <circle cx="155" cy="74" r="6" fill="#2DD4BF" stroke="#080D1A" stroke-width="2" />
+                                        <text x="155" y="53" text-anchor="middle" fill="#99F6E4" font-size="11" font-weight="700">Istanbul</text>
+                                        <text x="155" y="40" text-anchor="middle" fill="#94A3B8" font-size="9">Türkiye · 2021–2023</text>
+                                    </g>
+
+                                    <!-- Pin 3: Beijing & Shenzhen, China -->
+                                    <g class="cursor-pointer group" onclick="selectCorridorPin('china')" id="svg-pin-china">
+                                        <!-- Beijing -->
+                                        <circle cx="345" cy="78" r="11" fill="#14B8A6" opacity="0.3" class="pin-pulse" />
+                                        <circle cx="345" cy="78" r="6.5" fill="#14B8A6" stroke="#FFFFFF" stroke-width="2" />
+                                        <text x="345" y="57" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">Beijing</text>
+                                        <!-- Shenzhen -->
+                                        <circle cx="342" cy="150" r="6" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2" />
+                                        <text x="342" y="172" text-anchor="middle" fill="#BAE6FD" font-size="11" font-weight="700">Shenzhen</text>
+                                        <text x="342" y="185" text-anchor="middle" fill="#94A3B8" font-size="9">China · M.Econ &amp; GM</text>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <!-- Interactive Corridor Detail Preview Box -->
+                            <div id="corridor-preview" class="rounded-xl bg-slate-800/75 border border-slate-700/80 p-3.5 transition-all">
+                                <div class="flex items-center justify-between gap-2 mb-1.5">
+                                    <span id="corridor-country" class="text-xs font-bold uppercase tracking-wider text-teal-400"></span>
+                                    <span id="corridor-years" dir="ltr" class="text-[11px] font-medium text-slate-400"></span>
+                                </div>
+                                <div id="corridor-role" class="text-sm font-bold text-white mb-1"></div>
+                                <p id="corridor-desc" class="text-xs text-slate-300 leading-relaxed mb-2.5"></p>
+                                <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-700/70">
+                                    <div class="flex items-center gap-1.5">
+                                        <button type="button" onclick="selectCorridorPin('china')" data-pin-tab="china" class="pin-tab px-2.5 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer" data-i18n="hub_china_short">中国</button>
+                                        <button type="button" onclick="selectCorridorPin('turkiye')" data-pin-tab="turkiye" class="pin-tab px-2.5 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer" data-i18n="hub_turkiye_short">土耳其</button>
+                                        <button type="button" onclick="selectCorridorPin('syria')" data-pin-tab="syria" class="pin-tab px-2.5 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer" data-i18n="hub_syria_short">叙利亚</button>
+                                    </div>
+                                    <a href="#footprint" onclick="syncFootprintFromCorridor()" class="text-[11px] font-semibold text-teal-400 hover:text-teal-300 inline-flex items-center gap-1">
+                                        <span data-i18n="corridor_more">查看详情</span>
+                                        <span class="rtl:rotate-180 inline-block">→</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Key Impact Metric Cards -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5 mt-10 sm:mt-12">
+                    <!-- Metric 1 -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="metric_1_val">3 大市场</div>
+                        <div class="text-xs sm:text-sm font-semibold text-teal-700 mt-1" data-i18n="metric_1_title">跨国实战版图</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="metric_1_sub">中国 · 土耳其 · 叙利亚</div>
+                    </div>
+                    <!-- Metric 2 -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="metric_2_val">3 门语言</div>
+                        <div class="text-xs sm:text-sm font-semibold text-teal-700 mt-1" data-i18n="metric_2_title">多语种商务能力</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="metric_2_sub">阿语母语 · 英语流利 · 中文交流</div>
+                    </div>
+                    <!-- Metric 3 -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-amber-300 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-amber-700 tracking-tight" dir="ltr">4.1 → 4.6</div>
+                        <div class="text-xs sm:text-sm font-semibold text-navy-900 mt-1" data-i18n="metric_3_title">客户满意度提升</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="metric_3_sub">BRBR 服务、菜单与运营优化</div>
+                    </div>
+                    <!-- Metric 4 -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="metric_4_val">经济学硕士</div>
+                        <div class="text-xs sm:text-sm font-semibold text-teal-700 mt-1" data-i18n="metric_4_title">国际贸易专业</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="metric_4_sub">北京科技大学（USTB）</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. TRILINGUAL & CROSS-CULTURAL EDGE ==================== -->
+        <section id="languages" class="py-14 sm:py-20 bg-white border-y border-slate-200/80 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">
+                        <span class="w-6 h-0.5 bg-teal-700 rounded-full"></span>
+                        <span data-i18n="lang_sec_kicker">核心竞争壁垒</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="lang_sec_title">
+                        三语与跨文化商业优势
+                    </h2>
+                    <p class="mt-2.5 text-slate-600 text-sm sm:text-base leading-relaxed" data-i18n="lang_sec_desc">
+                        语言不仅是沟通工具，更是打通中东与华语商业生态的信任桥梁。点击下方任意语言卡片按钮，即可实时切换整站语言版本。
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                    <!-- Arabic Card -->
+                    <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-amber-400 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-3 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-bold mb-2" data-i18n="lang_ar_level">母语 · Native</span>
+                                    <h3 class="text-xl font-bold text-navy-900 flex items-center gap-2">
+                                        <span data-i18n="lang_ar_name">阿拉伯语</span>
+                                        <span class="text-base font-semibold text-amber-700 font-arabic">العربية</span>
+                                    </h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-700 font-bold text-sm font-arabic shrink-0">ع</div>
+                            </div>
+
+                            <!-- Visual Proficiency Bar -->
+                            <div class="mb-4">
+                                <div class="flex justify-between text-xs font-semibold text-slate-500 mb-1.5">
+                                    <span data-i18n="proficiency_label">商务熟练度</span>
+                                    <span class="text-amber-700">100%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+                                    <div class="h-full bg-amber-600 rounded-full w-full"></div>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="lang_ar_desc">
+                                深谙中东及北非（MENA）商业文化与消费者心理，胜任高阶商务谈判、本土渠道开拓、品牌文化本土化及当地市场深度洞察。
+                            </p>
+                        </div>
+
+                        <button type="button" onclick="setLanguage('ar')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-700 hover:text-white text-amber-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center gap-2 no-print">
+                            <span data-i18n="btn_preview_ar">切换至阿拉伯语预览</span>
+                            <span class="font-arabic">العربية</span>
+                        </button>
+                    </div>
+
+                    <!-- English Card -->
+                    <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-teal-400 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-3 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800 text-xs font-bold mb-2" data-i18n="lang_en_level">专业流利 · Full Professional</span>
+                                    <h3 class="text-xl font-bold text-navy-900 flex items-center gap-2">
+                                        <span data-i18n="lang_en_name">英语</span>
+                                        <span class="text-sm font-semibold text-teal-700">English</span>
+                                    </h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-200 flex items-center justify-center text-teal-700 font-bold text-sm shrink-0">EN</div>
+                            </div>
+
+                            <!-- Visual Proficiency Bar -->
+                            <div class="mb-4">
+                                <div class="flex justify-between text-xs font-semibold text-slate-500 mb-1.5">
+                                    <span data-i18n="proficiency_label">商务熟练度</span>
+                                    <span class="text-teal-700">95%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+                                    <div class="h-full bg-teal-700 rounded-full w-[95%]"></div>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="lang_en_desc">
+                                熟练应对国际贸易全流程、跨境销售规划、竞品与商业分析报告撰写、国际客户关系维护以及跨国团队协作。
+                            </p>
+                        </div>
+
+                        <button type="button" onclick="setLanguage('en')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-teal-300 bg-teal-50 hover:bg-teal-700 hover:text-white text-teal-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center gap-2 no-print">
+                            <span data-i18n="btn_preview_en">切换至英文预览</span>
+                            <span>EN</span>
+                        </button>
+                    </div>
+
+                    <!-- Mandarin Chinese Card -->
+                    <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-navy-700 hover:bg-white hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-3 mb-4">
+                                <div>
+                                    <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-200 text-navy-900 text-xs font-bold mb-2" data-i18n="lang_zh_level">中级交流 · Intermediate</span>
+                                    <h3 class="text-xl font-bold text-navy-900 flex items-center gap-2">
+                                        <span data-i18n="lang_zh_name">中文（普通话）</span>
+                                        <span class="text-sm font-semibold text-slate-500">中文</span>
+                                    </h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-xl bg-slate-200/80 border border-slate-300 flex items-center justify-center text-navy-900 font-bold text-sm shrink-0">中</div>
+                            </div>
+
+                            <!-- Visual Proficiency Bar -->
+                            <div class="mb-4">
+                                <div class="flex justify-between text-xs font-semibold text-slate-500 mb-1.5">
+                                    <span data-i18n="proficiency_label">商务熟练度</span>
+                                    <span class="text-navy-900">70%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+                                    <div class="h-full bg-navy-900 rounded-full w-[70%]"></div>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="lang_zh_desc">
+                                具备北京与深圳一线落地执行能力，能够直接对接本地供应商、统筹本土餐饮与社媒平台运营，并顺畅协调中英阿多元文化团队。
+                            </p>
+                        </div>
+
+                        <button type="button" onclick="setLanguage('zh')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-slate-300 bg-white hover:bg-navy-900 hover:text-white text-navy-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center gap-2 no-print">
+                            <span data-i18n="btn_preview_zh">切换至中文预览</span>
+                            <span>中文</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. OVERSEAS FOOTPRINT & COMMERCIAL CAPABILITIES ==================== -->
+        <section id="footprint" class="py-14 sm:py-20 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal">
+                    <div class="max-w-2xl">
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">
+                            <span class="w-6 h-0.5 bg-teal-700 rounded-full"></span>
+                            <span data-i18n="fp_kicker">多国实战沉淀</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="fp_title">
+                            出海版图与核心商业能力
+                        </h2>
+                    </div>
+
+                    <!-- Interactive 3-Hub Switcher Tabs -->
+                    <div class="inline-flex p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm self-start md:self-auto" role="tablist">
+                        <button type="button" onclick="selectFootprintHub('china')" data-hub-btn="china"
+                            class="hub-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer" data-i18n="hub_tab_china">
+                            中国 · 北京/深圳
+                        </button>
+                        <button type="button" onclick="selectFootprintHub('turkiye')" data-hub-btn="turkiye"
+                            class="hub-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer" data-i18n="hub_tab_turkiye">
+                            土耳其 · 伊斯坦布尔
+                        </button>
+                        <button type="button" onclick="selectFootprintHub('syria')" data-hub-btn="syria"
+                            class="hub-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer" data-i18n="hub_tab_syria">
+                            叙利亚 · 大马士革
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Active Hub Detail Card -->
+                <div id="hub-detail-card" class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-6 sm:p-8 mb-10 reveal transition-all">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <div class="lg:col-span-5 space-y-3">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span id="hub-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-teal-50 text-teal-800 border border-teal-200"></span>
+                                <span id="hub-period" dir="ltr" class="text-xs font-semibold text-slate-500"></span>
+                            </div>
+                            <h3 id="hub-heading" class="text-xl sm:text-2xl font-extrabold text-navy-900"></h3>
+                            <p id="hub-summary" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+                            <div class="pt-2">
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5" data-i18n="hub_roles_label">相关角色与学术背景</div>
+                                <div id="hub-roles" class="text-sm font-semibold text-navy-900"></div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 bg-slate-50 rounded-xl p-5 border border-slate-200/70">
+                            <div class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-3" data-i18n="hub_deliverables_label">关键落地与商业价值</div>
+                            <ul id="hub-points" class="space-y-2.5 text-sm text-slate-700"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Core Capability Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+                    <!-- Capability 1 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900 mb-2" data-i18n="cap_1_title">市场拓展与本土化</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="cap_1_desc">
+                            统筹新城市市场调研、招聘、供应链搭建及门店开业；在保留品牌原产地基因的同时，结合本地消费偏好定制产品与营销策略。
+                        </p>
+                    </div>
+
+                    <!-- Capability 2 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900 mb-2" data-i18n="cap_2_title">销售规划与竞品分析</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="cap_2_desc">
+                            带领并辅导销售团队开展客户谈判与关系维护，追踪市场趋势与竞品动态，为客户分层、定价策略与销售计划提供决策依据。
+                        </p>
+                    </div>
+
+                    <!-- Capability 3 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-slate-100 text-navy-900 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900 mb-2" data-i18n="cap_3_title">跨境供应链与跨部门协同</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="cap_3_desc">
+                            具备跨境供应商寻源、国际货运追踪与进出口单证经验，擅长衔接销售、物流、财务与多元文化团队，优化内部流程与执行稳定性。
+                        </p>
+                    </div>
+
+                    <!-- Capability 4 -->
+                    <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-navy-900 mb-2" data-i18n="cap_4_title">数据与客户反馈驱动运营</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="cap_4_desc">
+                            系统收集线上平台、社交媒体与线下门店反馈，结合 Excel 数据分析将高频痛点与偏好转化为可落地的服务、产品与促销迭代方案。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. SELECTED ACHIEVEMENTS SPOTLIGHT ==================== -->
+        <section id="achievements" class="py-14 sm:py-20 bg-navy-900 text-white scroll-mt-16 print-dark-reset">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-400 mb-2">
+                        <span class="w-6 h-0.5 bg-teal-400 rounded-full"></span>
+                        <span data-i18n="ach_kicker">可验证的业务结果</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white" data-i18n="ach_title">
+                        核心战绩亮点
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+                    <!-- Achievement Card 1 -->
+                    <div class="rounded-2xl bg-slate-800/75 border border-slate-700/80 p-6 sm:p-8 flex flex-col justify-between hover:border-teal-500/60 transition-all">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-teal-300 text-xs font-bold mb-4">
+                                <span data-i18n="ach_1_tag">0 → 1 跨城拓店</span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white mb-3" data-i18n="ach_1_title">
+                                主导品牌从北京拓展至深圳
+                            </h3>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6" data-i18n="ach_1_desc">
+                                全面负责 BRBR 叙利亚餐厅品牌由北京进军深圳的扩张落地，端到端统筹当地市场调研、团队招聘、本地供应商体系搭建及新店正式开业筹备。
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-4 border-t border-slate-700/80 text-center">
+                            <div class="rounded-xl bg-navy-900/70 py-2 px-2 text-xs font-semibold text-slate-200" data-i18n="ach_1_pill_1">市场调研</div>
+                            <div class="rounded-xl bg-navy-900/70 py-2 px-2 text-xs font-semibold text-slate-200" data-i18n="ach_1_pill_2">团队招聘</div>
+                            <div class="rounded-xl bg-navy-900/70 py-2 px-2 text-xs font-semibold text-slate-200" data-i18n="ach_1_pill_3">供应链搭建</div>
+                            <div class="rounded-xl bg-navy-900/70 py-2 px-2 text-xs font-semibold text-teal-300" data-i18n="ach_1_pill_4">开业落地</div>
+                        </div>
+                    </div>
+
+                    <!-- Achievement Card 2 -->
+                    <div class="rounded-2xl bg-slate-800/75 border border-slate-700/80 p-6 sm:p-8 flex flex-col justify-between hover:border-amber-400/60 transition-all">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold mb-4">
+                                <span data-i18n="ach_2_tag">精细化口碑增长</span>
+                            </div>
+                            <div class="flex flex-wrap items-baseline gap-3 mb-3">
+                                <h3 class="text-xl sm:text-2xl font-bold text-white" data-i18n="ach_2_title">客户满意度评分显著跃升</h3>
+                                <span dir="ltr" class="text-2xl sm:text-3xl font-extrabold text-amber-400">4.1 → 4.6</span>
+                            </div>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6" data-i18n="ach_2_desc">
+                                持续汇总餐饮平台、社交媒体及门店现场的客户声音，将高频痛点与口味偏好转化为服务流程、深圳本地化菜单及运营执行的系统性改进，推动评分从 4.1 提升至 4.6。
+                            </p>
+                        </div>
+
+                        <!-- Visual Rating Lift Meter -->
+                        <div class="pt-4 border-t border-slate-700/80 space-y-2.5">
+                            <div class="flex items-center justify-between text-xs font-semibold">
+                                <span class="text-slate-400" data-i18n="ach_2_before">优化前评分</span>
+                                <span dir="ltr" class="text-slate-300">4.1 / 5.0</span>
+                            </div>
+                            <div class="w-full h-2 rounded-full bg-navy-900 overflow-hidden">
+                                <div class="h-full bg-slate-500 rounded-full w-[82%]"></div>
+                            </div>
+                            <div class="flex items-center justify-between text-xs font-semibold pt-1">
+                                <span class="text-amber-300" data-i18n="ach_2_after">优化后评分（+0.5 提升）</span>
+                                <span dir="ltr" class="text-amber-400 font-bold">4.6 / 5.0</span>
+                            </div>
+                            <div class="w-full h-2.5 rounded-full bg-navy-900 overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-amber-500 to-teal-400 rounded-full w-[92%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. EXPERIENCE TIMELINE (FILTERABLE) ==================== -->
+        <section id="experience" class="py-14 sm:py-20 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">
+                            <span class="w-6 h-0.5 bg-teal-700 rounded-full"></span>
+                            <span data-i18n="exp_kicker">职业轨迹</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="exp_title">
+                            国际工作履历
+                        </h2>
+                    </div>
+
+                    <!-- Country Filter Controls -->
+                    <div class="flex flex-wrap items-center gap-2 no-print" role="group" aria-label="Filter experience by country">
+                        <button type="button" onclick="filterExperience('all')" data-exp-filter="all"
+                            class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_all">
+                            全部经历 (4)
+                        </button>
+                        <button type="button" onclick="filterExperience('china')" data-exp-filter="china"
+                            class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_china">
+                            中国
+                        </button>
+                        <button type="button" onclick="filterExperience('turkiye')" data-exp-filter="turkiye"
+                            class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_turkiye">
+                            土耳其
+                        </button>
+                        <button type="button" onclick="filterExperience('syria')" data-exp-filter="syria"
+                            class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_syria">
+                            叙利亚
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Timeline Container -->
+                <div id="experience-list" class="relative border-s-2 border-slate-200 ms-3 sm:ms-4 space-y-6 reveal">
+                    <!-- Rendered dynamically via JS for seamless trilingual & filter support -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. EDUCATION, CERTIFICATIONS & TOOLKIT ==================== -->
+        <section id="education" class="py-14 sm:py-20 bg-white border-t border-slate-200/80 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">
+                        <span class="w-6 h-0.5 bg-teal-700 rounded-full"></span>
+                        <span data-i18n="edu_kicker">学术基础与专业装备</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight" data-i18n="edu_title">
+                        教育背景、认证与技能矩阵
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 reveal">
+                    <!-- Education Cards (Left 7 Cols) -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400" data-i18n="edu_sub_academic">高等教育</h3>
+
+                        <!-- USTB Master's -->
+                        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-teal-300 transition-all">
+                            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-teal-100 text-teal-800 text-xs font-bold mb-1.5" data-i18n="edu_1_degree_tag">经济学硕士</span>
+                                    <h4 class="text-lg font-bold text-navy-900" data-i18n="edu_1_school">北京科技大学（USTB）</h4>
+                                </div>
+                                <span dir="ltr" class="text-xs font-semibold text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
+                                    Sep 2019 – Jul 2020 &amp; Sep 2023 – Jul 2025
+                                </span>
+                            </div>
+                            <div class="text-sm font-semibold text-teal-800 mb-1" data-i18n="edu_1_major">国际贸易（Master of Economics, International Trade）</div>
+                            <div class="text-xs text-slate-500 flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                </svg>
+                                <span data-i18n="edu_1_loc">中国 · 北京</span>
+                            </div>
+                        </div>
+
+                        <!-- Damascus University Bachelor's -->
+                        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-amber-300 transition-all">
+                            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800 text-xs font-bold mb-1.5" data-i18n="edu_2_degree_tag">经济学学士</span>
+                                    <h4 class="text-lg font-bold text-navy-900" data-i18n="edu_2_school">大马士革大学（Damascus University）</h4>
+                                </div>
+                                <span dir="ltr" class="text-xs font-semibold text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
+                                    Sep 2012 – Jul 2016
+                                </span>
+                            </div>
+                            <div class="text-sm font-semibold text-amber-800 mb-1" data-i18n="edu_2_major">银行与保险（Bachelor of Economics, Banking and Insurance）</div>
+                            <div class="text-xs text-slate-500 flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                </svg>
+                                <span data-i18n="edu_2_loc">叙利亚 · 大马士革</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills & Certifications (Right 5 Cols) -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400" data-i18n="edu_sub_skills">专业技能与培训认证</h3>
+
+                        <!-- Commercial & Operations Skills -->
+                        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/90">
+                            <h4 class="text-sm font-bold text-navy-900 mb-3.5" data-i18n="skills_group_1">商业运营与跨文化技能</h4>
+                            <div id="skills-commercial" class="flex flex-wrap gap-2">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Certifications & Analytical Training -->
+                        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/90">
+                            <h4 class="text-sm font-bold text-navy-900 mb-3.5" data-i18n="skills_group_2">数据分析与项目管理培训</h4>
+                            <ul id="skills-training" class="space-y-2.5 text-sm text-slate-700">
+                                <!-- Rendered dynamically -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 7. CONTACT FOOTER ==================== -->
+        <section id="contact" class="py-14 sm:py-20 bg-navy-950 text-white scroll-mt-16 print-dark-reset">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-navy-900 via-navy-900 to-teal-950/80 rounded-3xl p-7 sm:p-12 border border-slate-800 shadow-2xl">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Left Message -->
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-teal-300 text-xs font-semibold">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                </svg>
+                                <span data-i18n="contact_loc_badge">常驻中国：北京 / 深圳</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white" data-i18n="contact_title">
+                                期待与您共探出海业务与市场增长
+                            </h2>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl" data-i18n="contact_desc">
+                                如您正在寻找熟悉中东与土耳其市场、具备中国本土落地执行经验且精通阿/英/中三语的海外业务或市场运营人才，欢迎随时联系沟通。
+                            </p>
+                        </div>
+
+                        <!-- Right Contact Cards + Copy Actions -->
+                        <div class="lg:col-span-5 space-y-3.5">
+                            <!-- Phone Box -->
+                            <div class="rounded-2xl bg-slate-900/90 border border-slate-700/80 p-4 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="text-xs text-slate-400 font-medium mb-0.5" data-i18n="contact_phone_label">电话 / 微信同号</div>
+                                    <a href="tel:+8618210301565" dir="ltr" class="text-sm sm:text-base font-bold text-white hover:text-teal-300 transition-colors block truncate">
+                                        +86 182 1030 1565
+                                    </a>
+                                </div>
+                                <button type="button" onclick="copyToClipboard('+86 182 1030 1565', 'phone')"
+                                    class="shrink-0 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-teal-700 text-slate-200 hover:text-white text-xs font-semibold border border-slate-700 transition-all cursor-pointer no-print"
+                                    data-i18n="btn_copy">
+                                    复制
+                                </button>
+                            </div>
+
+                            <!-- Email Box -->
+                            <div class="rounded-2xl bg-slate-900/90 border border-slate-700/80 p-4 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="text-xs text-slate-400 font-medium mb-0.5" data-i18n="contact_email_label">电子邮箱</div>
+                                    <a href="mailto:alaaalrefai9557@hotmail.com" dir="ltr" class="text-sm sm:text-base font-bold text-white hover:text-teal-300 transition-colors block truncate">
+                                        alaaalrefai9557@hotmail.com
+                                    </a>
+                                </div>
+                                <button type="button" onclick="copyToClipboard('alaaalrefai9557@hotmail.com', 'email')"
+                                    class="shrink-0 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-teal-700 text-slate-200 hover:text-white text-xs font-semibold border border-slate-700 transition-all cursor-pointer no-print"
+                                    data-i18n="btn_copy">
+                                    复制
+                                </button>
+                            </div>
+
+                            <!-- Direct Mailto & Print Actions -->
+                            <div class="grid grid-cols-2 gap-3 pt-1 no-print">
+                                <a href="mailto:alaaalrefai9557@hotmail.com?subject=Overseas%20Business%20%26%20Market%20Operations%20Inquiry"
+                                    class="py-3 px-4 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs sm:text-sm font-bold text-center transition-all shadow-sm">
+                                    <span data-i18n="btn_send_email">发送邮件</span>
+                                </a>
+                                <button type="button" onclick="window.print()"
+                                    class="py-3 px-4 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold text-center border border-white/15 transition-all cursor-pointer">
+                                    <span data-i18n="cta_print">打印 / 保存 PDF</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minimal Copyright Line -->
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+                    <div class="flex items-center gap-2">
+                        <span class="font-semibold text-slate-300">Alaa Al Rifai</span>
+                        <span>·</span>
+                        <span class="font-arabic text-amber-400/90">علاء الرفاعي</span>
+                    </div>
+                    <div data-i18n="footer_note">海外业务与市场运营 · 支持中文 / English / العربية 三语浏览</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+    <div id="toast-container" class="fixed bottom-5 end-5 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+    <!-- ==================== APPLICATION LOGIC & TRILINGUAL DATA ==================== -->
+    <script>
+        /**
+         * Complete Trilingual Dictionary (zh | en | ar)
+         * Every piece of resume content is strictly faithful to Alaa Al Rifai's factual resume.
+         */
+        const I18N = {
+            zh: {
+                dir: 'ltr',
+                htmlLang: 'zh-CN',
+                pageTitle: 'Alaa Al Rifai | 海外业务与市场运营',
+                nav_subtitle: '海外业务与市场运营',
+                nav_languages: '三语优势',
+                nav_footprint: '出海版图',
+                nav_achievements: '核心战绩',
+                nav_experience: '工作履历',
+                nav_education: '教育与技能',
+                nav_contact: '联系我',
+
+                hero_badge: '开放沟通 · 海外业务与中东—中国市场运营机会',
+                hero_headline: '链接中国、土耳其与中东市场的跨国商业运营专家',
+                hero_summary: '商业运营与海外业务专业人士，拥有北京科技大学国际贸易学经济学硕士学位，具备中国、土耳其及叙利亚三国实战工作经验。曾主导本地市场营销、销售团队管理与品牌跨城扩张，擅长以客户反馈与市场分析驱动业务决策。',
+                location_text: '中国 · 北京 / 深圳',
+                hero_lang_inline: '阿拉伯语（母语） · 英语（专业流利） · 中文（中级交流）',
+                cta_contact: '联系我',
+                cta_print: '打印 / 保存 PDF',
+                cta_trilingual: '体验三语切换',
+
+                corridor_kicker: '跨国实战走廊',
+                corridor_title: '叙利亚 ↔ 土耳其 ↔ 中国',
+                corridor_hint: '点击节点切换',
+                corridor_more: '查看市场详情',
+                hub_china_short: '中国',
+                hub_turkiye_short: '土耳其',
+                hub_syria_short: '叙利亚',
+
+                metric_1_val: '3 大市场',
+                metric_1_title: '跨国商业履历',
+                metric_1_sub: '中国 · 土耳其 · 叙利亚',
+                metric_2_val: '3 门语言',
+                metric_2_title: '多语种沟通壁垒',
+                metric_2_sub: '阿语母语 · 英语流利 · 中文交流',
+                metric_3_title: '客户满意度提升',
+                metric_3_sub: 'BRBR 服务、菜单与运营迭代',
+                metric_4_val: '经济学硕士',
+                metric_4_title: '国际贸易专业',
+                metric_4_sub: '北京科技大学（USTB）',
+
+                lang_sec_kicker: '核心竞争壁垒',
+                lang_sec_title: '三语与跨文化商业优势',
+                lang_sec_desc: '语言不仅是沟通工具，更是打通中东与华语商业生态的信任桥梁。点击下方任意语言卡片按钮，即可实时切换整站语言版本进行预览。',
+                proficiency_label: '商务应用水平',
+                lang_ar_level: '母语 · Native',
+                lang_ar_name: '阿拉伯语',
+                lang_ar_desc: '原生中东及北非（MENA）文化底蕴，精准把握当地商务谈判逻辑、市场消费偏好与客户心理，助力品牌高效切入阿拉伯语市场。',
+                btn_preview_ar: '切换为阿拉伯语浏览本页',
+                lang_en_level: '专业流利 · Full Professional',
+                lang_en_name: '英语',
+                lang_en_desc: '流利胜任国际贸易全流程、跨境销售规划、管理层汇报、竞品分析及全球客户关系维护，无缝衔接跨国业务伙伴。',
+                btn_preview_en: '切换为英文浏览本页',
+                lang_zh_level: '中级交流 · Intermediate',
+                lang_zh_name: '中文（普通话）',
+                lang_zh_desc: '具备北京与深圳一线商业落地执行能力，能够直接对接本地供应商、统筹本土餐饮及社媒平台运营，并高效协调多元文化团队。',
+                btn_preview_zh: '当前为中文视图',
+
+                fp_kicker: '多国实战沉淀',
+                fp_title: '出海版图与核心商业能力',
+                hub_tab_china: '中国 · 北京/深圳',
+                hub_tab_turkiye: '土耳其 · 伊斯坦布尔',
+                hub_tab_syria: '叙利亚 · 大马士革',
+                hub_roles_label: '当地任职与学术背景',
+                hub_deliverables_label: '核心运营职责与交付价值',
+
+                cap_1_title: '市场拓展与本土化',
+                cap_1_desc: '统筹新城市市场调研、招聘、供应商对接及分店启动；在保留品牌原有文化特色的同时，依据当地客群偏好与竞争格局优化产品与营销。',
+                cap_2_title: '销售规划与竞品分析',
+                cap_2_desc: '管理并辅导销售团队进行客户谈判与关系维护，洞察市场趋势与竞品动向，将销售数据与市场观察转化为客户分层与定价输入。',
+                cap_3_title: '跨境供应链与跨部门协同',
+                cap_3_desc: '具备跨境供应商调研、国际货运跟踪与进出口单证管理经验，擅长联动销售、物流与财务团队，优化内部文档与工作流程。',
+                cap_4_title: '数据与客户反馈驱动运营',
+                cap_4_desc: '系统收集线上平台、社交媒体及线下门店反馈，结合 Excel 数据分析能力，将高频问题转化为服务、产品与促销优化举措。',
+
+                ach_kicker: '可验证的业务结果',
+                ach_title: '核心战绩亮点',
+                ach_1_tag: '0 → 1 跨城扩张',
+                ach_1_title: '主导 BRBR 从北京拓展至深圳',
+                ach_1_desc: '全面领导叙利亚餐饮品牌 BRBR 从北京到深圳的跨城扩张项目，端到端协调当地市场调研、人员招聘、本地供应商资源及深圳新店开业落地。',
+                ach_1_pill_1: '市场调研',
+                ach_1_pill_2: '团队招聘',
+                ach_1_pill_3: '供应商协调',
+                ach_1_pill_4: '分店启动',
+                ach_2_tag: '口碑与体验跃升',
+                ach_2_title: '客户满意度评分大幅提升',
+                ach_2_desc: '通过整合餐饮平台、社交媒体与门店现场的多渠道客户反馈，针对性推进服务标准、深圳本地化菜单及运营流程改造，推动客户满意度评分从 4.1 提升至 4.6。',
+                ach_2_before: '优化前客户评分',
+                ach_2_after: '优化后客户评分（+0.5）',
+
+                exp_kicker: '职业轨迹',
+                exp_title: '国际工作履历',
+                filter_all: '全部经历 (4)',
+                filter_china: '中国',
+                filter_turkiye: '土耳其',
+                filter_syria: '叙利亚',
+
+                edu_kicker: '学术基础与专业装备',
+                edu_title: '教育背景、认证与技能矩阵',
+                edu_sub_academic: '高等教育',
+                edu_1_degree_tag: '经济学硕士',
+                edu_1_school: '北京科技大学（University of Science and Technology Beijing）',
+                edu_1_major: '国际贸易（Master of Economics, International Trade）',
+                edu_1_loc: '中国 · 北京',
+                edu_2_degree_tag: '经济学学士',
+                edu_2_school: '大马士革大学（Damascus University）',
+                edu_2_major: '银行与保险（Bachelor of Economics, Banking and Insurance）',
+                edu_2_loc: '叙利亚 · 大马士革',
+                edu_sub_skills: '专业技能与培训认证',
+                skills_group_1: '商业运营与跨文化能力',
+                skills_group_2: '数据分析与项目管理认证',
+
+                contact_loc_badge: '现居中国：北京 / 深圳',
+                contact_title: '期待与您探讨海外业务与市场运营合作',
+                contact_desc: '如您的团队正在布局中东、土耳其或跨国商业运营，需要兼具阿/英/中三语能力与多国一线落地经验的合作伙伴，欢迎直接联系。',
+                contact_phone_label: '联系电话',
+                contact_email_label: '电子邮箱',
+                btn_copy: '复制',
+                btn_send_email: '发送邮件',
+                footer_note: '海外业务与市场运营个人主页 · 支持 中文 / EN / العربية 实时切换',
+
+                toast_copied_phone: '已复制电话号码：+86 182 1030 1565',
+                toast_copied_email: '已复制邮箱：alaaalrefai9557@hotmail.com',
+                toast_lang_switched: '已切换至中文界面',
+
+                hubs: {
+                    china: {
+                        country: '中国 · CHINA',
+                        years: '2019–2020 & 2023–至今',
+                        badge: '核心运营基地 · 北京 / 深圳',
+                        heading: '品牌跨城扩张、本地化营销与多元文化团队管理',
+                        role: 'BRBR 叙利亚餐厅总经理 · 北京科技大学国际贸易硕士',
+                        summary: '深耕北京与深圳两大一线商业城市，将国际贸易学术体系与中国高度数字化的本地生活营销实战紧密结合。',
+                        points: [
+                            '主导 BRBR 品牌从北京拓展至深圳的 0→1 落地，统筹市场调研、招聘、供应商对接与开业启动。',
+                            '策划并执行本地餐饮平台、社交媒体与社群渠道营销活动，提升品牌曝光并驱动获客。',
+                            '在保留叙利亚品牌本色的基础上，依据深圳消费者偏好与竞争格局迭代本土化菜单。',
+                            '管理多元文化团队并把控服务与供应链一致性，推动客户满意度评分由 4.1 提升至 4.6。',
+                            '完成北京科技大学国际贸易学经济学硕士学位，夯实跨境商业理论基础。'
+                        ]
+                    },
+                    turkiye: {
+                        country: '土耳其 · TÜRKIYE',
+                        years: '2021年1月 – 2023年8月',
+                        badge: '欧亚外贸枢纽 · 伊斯坦布尔',
+                        heading: '外贸销售团队管理、市场细分定价与跨部门运营统筹',
+                        role: 'FOI Istanbul Dis Ticaret 行政经理 & 销售经理',
+                        summary: '在伊斯坦布尔外贸公司连续担任销售经理与行政经理，兼具一线业务增长突破与中后台跨部门协同管理视野。',
+                        points: [
+                            '带领并辅导销售团队，指导客户沟通、长期关系维护与商务谈判执行。',
+                            '深入分析市场趋势、竞争对手动态与客户需求，挖掘商机并支撑客户细分策略。',
+                            '复盘销售数据并将一线市场观察转化为定价策略与销售规划的核心输入。',
+                            '统筹日常行政运营，高效衔接销售、物流与财务团队，保障跨部门日常运转顺畅。',
+                            '优化内部文档、工作流程与任务分配，并开展产品知识与沟通技巧员工培训。'
+                        ]
+                    },
+                    syria: {
+                        country: '叙利亚 · SYRIA',
+                        years: '2012年 – 2018年',
+                        badge: '中东起点 · 大马士革',
+                        heading: '跨境供应商寻源、国际货运追踪与进出口单证管理',
+                        role: 'Mahrous Institute for Trading 物流助理 · 大马士革大学经济学学士',
+                        summary: '从大马士革启航外贸职业生涯，建立扎实的跨境物流单证、供应商沟通与银行保险经济学根基。',
+                        points: [
+                            '开展跨境订单供应商调研，协调国际发运与物流交付要求。',
+                            '全程跟进跨境订单并追踪国际物流进度，与供应商保持高效发运状态同步。',
+                            '编制贸易发票，规范维护进出口单证、交易、财务及行政档案记录。',
+                            '在大马士革大学获得银行与保险方向经济学学士学位。'
+                        ]
+                    }
+                },
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: '中国',
+                        company: 'BRBR Syrian Restaurant',
+                        role: '总经理（General Manager）',
+                        location: '中国 · 北京 / 深圳',
+                        period: 'Oct 2025 – Present',
+                        highlight: '4.1 → 4.6 口碑跃升 · 北京→深圳拓店',
+                        bullets: [
+                            '主导叙利亚餐饮品牌从北京向深圳的跨城扩张，统筹当地市场调研、人员招聘、供应商协调及分店开业落地。',
+                            '策划并执行覆盖餐饮平台、社交媒体与社群渠道的本地化营销活动，提升品牌知名度并吸引目标客群。',
+                            '系统收集线上平台、社交媒体及门店互动中的客户反馈，将高频问题与消费偏好转化为服务、菜单与促销优化方案。',
+                            '在保留品牌叙利亚文化辨识度的同时，结合深圳客群口味偏好与竞争格局对菜单进行本土化调整。',
+                            '管理多元文化团队，协调服务执行与供应链稳定性；通过服务、菜单与运营优化，将客户满意度评分从 4.1 提升至 4.6。'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: '土耳其',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: '行政经理（Administrative Manager）',
+                        location: '土耳其 · 伊斯坦布尔',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: '跨部门协同 · 流程规范与培训',
+                        bullets: [
+                            '统筹公司行政运营，紧密衔接销售、物流与财务团队，确保日常业务高效流转。',
+                            '优化内部文档体系、工作流程与任务分配机制，并支持人员配置与财务行政管理工作。',
+                            '组织并开展产品知识与商务沟通类员工培训，提升团队整体业务执行的一致性。'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: '土耳其',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: '销售经理（Sales Manager）',
+                        location: '土耳其 · 伊斯坦布尔',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: '销售团队辅导 · 竞品分析与定价',
+                        bullets: [
+                            '带领并辅导销售团队，指导日常客户沟通、客户关系维护与关键商务谈判。',
+                            '分析市场趋势、竞争对手活动与客户需求，发掘商业机会并为客户细分提供依据。',
+                            '复盘销售数据，将一线市场洞察转化为产品定价与销售规划的关键决策输入。'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: '叙利亚',
+                        company: 'Mahrous Institute for Trading',
+                        role: '物流助理（Logistics Assistant）',
+                        location: '叙利亚 · 大马士革',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: '跨境订单追踪 · 进出口单证',
+                        bullets: [
+                            '调研并筛选供应商，针对跨境贸易订单协调发运标准与物流需求。',
+                            '全程跟进订单履约并追踪国际货运交付，与供应商持续沟通确认发运状态。',
+                            '编制商业发票，规范整理并维护进出口单证相关的交易、财务与行政记录。'
+                        ]
+                    }
+                ],
+
+                skillsCommercial: [
+                    '本地化市场营销',
+                    '客户反馈分析',
+                    '竞品研究',
+                    '销售规划',
+                    '客户关系管理',
+                    '跨文化商务沟通',
+                    '多元团队协调'
+                ],
+                skillsTraining: [
+                    'Excel 数据分析（Excel-based data analysis）',
+                    '商务与高级 Excel 认证（Business and Advanced Excel Certification）',
+                    '90 小时 PMP 项目管理专业培训（90 Hours of PMP Training）'
+                ]
+            },
+
+            en: {
+                dir: 'ltr',
+                htmlLang: 'en',
+                pageTitle: 'Alaa Al Rifai | Overseas Business & Market Operations',
+                nav_subtitle: 'Overseas Business & Market Operations',
+                nav_languages: 'Trilingual Edge',
+                nav_footprint: 'Global Footprint',
+                nav_achievements: 'Achievements',
+                nav_experience: 'Experience',
+                nav_education: 'Education & Skills',
+                nav_contact: 'Contact',
+
+                hero_badge: 'Open to Overseas Business & MENA–China Market Operations',
+                hero_headline: 'Bridging China, Türkiye & MENA Markets through Commercial Execution',
+                hero_summary: "Commercial operations professional with a master's degree in International Trade and work experience in China, Türkiye and Syria. Has led local marketing, sales teams and a branch expansion, using customer feedback and market analysis to guide decisions.",
+                location_text: 'Beijing / Shenzhen, China',
+                hero_lang_inline: 'Arabic (Native) · English (Full Professional) · Mandarin Chinese (Intermediate)',
+                cta_contact: 'Get in Touch',
+                cta_print: 'Print / Save PDF',
+                cta_trilingual: 'Explore Trilingual Edge',
+
+                corridor_kicker: 'Cross-Border Operations Corridor',
+                corridor_title: 'Syria ↔ Türkiye ↔ China',
+                corridor_hint: 'Click pins to explore',
+                corridor_more: 'View market details',
+                hub_china_short: 'China',
+                hub_turkiye_short: 'Türkiye',
+                hub_syria_short: 'Syria',
+
+                metric_1_val: '3 Markets',
+                metric_1_title: 'Cross-Border Track Record',
+                metric_1_sub: 'China · Türkiye · Syria',
+                metric_2_val: '3 Languages',
+                metric_2_title: 'Trilingual Advantage',
+                metric_2_sub: 'Arabic · English · Mandarin',
+                metric_3_title: 'Customer Satisfaction Lift',
+                metric_3_sub: 'BRBR Service, Menu & Operations',
+                metric_4_val: 'M.Econ',
+                metric_4_title: 'International Trade',
+                metric_4_sub: 'USTB, Beijing',
+
+                lang_sec_kicker: 'Core Differentiator',
+                lang_sec_title: 'Trilingual & Cross-Cultural Commercial Edge',
+                lang_sec_desc: 'Fluency across Arabic, English, and Mandarin Chinese enables direct stakeholder trust, localized execution, and seamless alignment between Chinese teams and international markets. Switch this live page into any language below.',
+                proficiency_label: 'Commercial Proficiency',
+                lang_ar_level: 'Native',
+                lang_ar_name: 'Arabic',
+                lang_ar_desc: 'Native MENA cultural fluency, business negotiation, regional consumer insight, and authentic market localization for Arabic-speaking markets.',
+                btn_preview_ar: 'Preview site in Arabic',
+                lang_en_level: 'Full Professional Proficiency',
+                lang_en_name: 'English',
+                lang_en_desc: 'International trade operations, cross-border sales planning, competitor analysis, executive reporting, and global client relationship management.',
+                btn_preview_en: 'Currently viewing in English',
+                lang_zh_level: 'Intermediate',
+                lang_zh_name: 'Mandarin Chinese',
+                lang_zh_desc: 'On-the-ground execution in Beijing and Shenzhen, direct supplier liaison, local dining & social platform coordination, and multicultural team alignment.',
+                btn_preview_zh: 'Preview site in Chinese',
+
+                fp_kicker: 'Multi-Market Execution',
+                fp_title: 'Overseas Footprint & Commercial Capabilities',
+                hub_tab_china: 'China · Beijing & Shenzhen',
+                hub_tab_turkiye: 'Türkiye · Istanbul',
+                hub_tab_syria: 'Syria · Damascus',
+                hub_roles_label: 'Roles & Academic Foundation',
+                hub_deliverables_label: 'Operational Scope & Value Delivered',
+
+                cap_1_title: 'Market Entry & Localization',
+                cap_1_desc: 'End-to-end coordination of local market research, hiring, supplier onboarding, and branch launch while adapting offerings to local tastes and competition.',
+                cap_2_title: 'Sales Planning & Competitor Analysis',
+                cap_2_desc: 'Leading and coaching sales teams in negotiation and account management while translating sales data and competitor insights into segmentation and pricing.',
+                cap_3_title: 'Cross-Border Supply Chain & Coordination',
+                cap_3_desc: 'Hands-on supplier research, international shipment tracking, import/export documentation, and cross-functional alignment across sales, logistics, and finance.',
+                cap_4_title: 'Data & Feedback-Driven Operations',
+                cap_4_desc: 'Synthesizing feedback across online platforms, social media, and in-store interactions—backed by Excel analytics—to drive measurable service and operational upgrades.',
+
+                ach_kicker: 'Verified Business Impact',
+                ach_title: 'Selected Achievements Spotlight',
+                ach_1_tag: '0 → 1 Branch Expansion',
+                ach_1_title: 'Beijing-to-Shenzhen Brand Expansion',
+                ach_1_desc: "Led BRBR's expansion from Beijing to Shenzhen, coordinating local market research, recruitment, suppliers, and the complete branch launch.",
+                ach_1_pill_1: 'Market Research',
+                ach_1_pill_2: 'Recruitment',
+                ach_1_pill_3: 'Suppliers',
+                ach_1_pill_4: 'Branch Launch',
+                ach_2_tag: 'Customer Experience Growth',
+                ach_2_title: 'Customer Satisfaction Rating Lift',
+                ach_2_desc: 'Collected feedback across dining platforms, social media, and in-store interactions—turning recurring insights into service, menu, and operational improvements that raised ratings from 4.1 to 4.6.',
+                ach_2_before: 'Baseline Rating',
+                ach_2_after: 'Post-Optimization Rating (+0.5)',
+
+                exp_kicker: 'Career Progression',
+                exp_title: 'International Experience Timeline',
+                filter_all: 'All Markets (4)',
+                filter_china: 'China',
+                filter_turkiye: 'Türkiye',
+                filter_syria: 'Syria',
+
+                edu_kicker: 'Academic & Analytical Toolkit',
+                edu_title: 'Education, Certifications & Skills',
+                edu_sub_academic: 'Education',
+                edu_1_degree_tag: 'Master of Economics',
+                edu_1_school: 'University of Science and Technology Beijing (USTB)',
+                edu_1_major: 'International Trade',
+                edu_1_loc: 'Beijing, China',
+                edu_2_degree_tag: 'Bachelor of Economics',
+                edu_2_school: 'Damascus University',
+                edu_2_major: 'Banking and Insurance',
+                edu_2_loc: 'Damascus, Syria',
+                edu_sub_skills: 'Skills & Professional Training',
+                skills_group_1: 'Commercial & Cross-Cultural Skills',
+                skills_group_2: 'Analytics & Project Management Training',
+
+                contact_loc_badge: 'Based in Beijing / Shenzhen, China',
+                contact_title: "Let's Connect on Overseas Business & Market Operations",
+                contact_desc: 'Looking for a trilingual commercial operator who bridges China, Türkiye, and MENA markets with hands-on expansion, sales, and localization experience? Reach out directly.',
+                contact_phone_label: 'Phone',
+                contact_email_label: 'Email',
+                btn_copy: 'Copy',
+                btn_send_email: 'Send Email',
+                footer_note: 'Overseas Business & Market Operations · Live Trilingual Portfolio (中文 / EN / العربية)',
+
+                toast_copied_phone: 'Copied phone: +86 182 1030 1565',
+                toast_copied_email: 'Copied email: alaaalrefai9557@hotmail.com',
+                toast_lang_switched: 'Switched to English',
+
+                hubs: {
+                    china: {
+                        country: 'CHINA',
+                        years: '2019–2020 & 2023–Present',
+                        badge: 'Primary Hub · Beijing & Shenzhen',
+                        heading: '0→1 Branch Expansion, Localized Marketing & Multicultural Leadership',
+                        role: 'General Manager, BRBR Syrian Restaurant · M.Econ, USTB Beijing',
+                        summary: 'Operating across Beijing and Shenzhen, combining graduate training in International Trade with direct execution in China’s local dining, social, and supply ecosystems.',
+                        points: [
+                            "Led BRBR's expansion from Beijing to Shenzhen, coordinating local market research, hiring, suppliers, and branch launch.",
+                            'Planned and executed local marketing campaigns across dining platforms, social media, and community channels.',
+                            "Adapted the Shenzhen menu to customer preferences and local competition while preserving the brand's Syrian identity.",
+                            'Managed a multicultural team and supply consistency, improving customer satisfaction ratings from 4.1 to 4.6.',
+                            'Completed a Master of Economics in International Trade at University of Science and Technology Beijing.'
+                        ]
+                    },
+                    turkiye: {
+                        country: 'TÜRKIYE',
+                        years: 'Jan 2021 – Aug 2023',
+                        badge: 'Regional Trade Hub · Istanbul',
+                        heading: 'Sales Team Leadership, Market Segmentation & Cross-Functional Operations',
+                        role: 'Administrative Manager & Sales Manager · FOI Istanbul Dis Ticaret',
+                        summary: 'Progressed across commercial sales leadership and administrative operations in Istanbul, connecting commercial strategy with daily logistics and finance execution.',
+                        points: [
+                            'Led and coached the sales team across customer communication, relationship management, and negotiation.',
+                            'Analyzed market trends, competitor activity, and customer needs to uncover opportunities and inform segmentation.',
+                            'Reviewed sales data and translated market observations into pricing and sales planning inputs.',
+                            'Coordinated administrative operations connecting sales, logistics, and finance teams to maintain workflow momentum.',
+                            'Improved internal documentation, workflows, and task allocation while delivering product and communication training.'
+                        ]
+                    },
+                    syria: {
+                        country: 'SYRIA',
+                        years: '2012 – 2018',
+                        badge: 'MENA Foundation · Damascus',
+                        heading: 'Cross-Border Supplier Research, Shipment Tracking & Trade Documentation',
+                        role: 'Logistics Assistant, Mahrous Institute for Trading · B.Econ, Damascus University',
+                        summary: 'Built foundational expertise in international trade logistics, supplier follow-up, and economics in Damascus.',
+                        points: [
+                            'Researched suppliers and coordinated shipment requirements for cross-border commercial orders.',
+                            'Followed up on orders and tracked international deliveries, liaising closely with suppliers on shipment status.',
+                            'Prepared invoices and maintained transaction, financial, and administrative records for import/export documentation.',
+                            'Earned a Bachelor of Economics in Banking and Insurance from Damascus University.'
+                        ]
+                    }
+                },
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: 'China',
+                        company: 'BRBR Syrian Restaurant',
+                        role: 'General Manager',
+                        location: 'Beijing and Shenzhen, China',
+                        period: 'Oct 2025 – Present',
+                        highlight: '4.1 → 4.6 Rating Lift · Beijing → Shenzhen Expansion',
+                        bullets: [
+                            'Led the expansion of a Syrian restaurant brand from Beijing to Shenzhen, coordinating local market research, recruitment, suppliers and the branch launch.',
+                            'Planned and ran local marketing campaigns across dining platforms, social media and community channels to build visibility and attract customers.',
+                            'Collected feedback from online platforms, social media and in-store interactions, turning recurring issues and preferences into service, menu and promotion changes.',
+                            "Adapted the Shenzhen menu to customer preferences and the competitive landscape while preserving the brand's Syrian identity.",
+                            'Managed a multicultural team and coordinated service execution and supply consistency. Customer satisfaction ratings improved from 4.1 to 4.6 following changes to service, menu and operations.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'Türkiye',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'Administrative Manager',
+                        location: 'Istanbul, Türkiye',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: 'Cross-Functional Ops · Workflow & Training',
+                        bullets: [
+                            'Coordinated administrative operations and connected sales, logistics and finance teams to keep daily work moving.',
+                            'Improved internal documentation, workflows and task allocation, and supported staffing and financial administration.',
+                            'Delivered employee training on product knowledge and communication to support consistent team performance.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'Türkiye',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'Sales Manager',
+                        location: 'Istanbul, Türkiye',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: 'Sales Coaching · Segmentation & Pricing',
+                        bullets: [
+                            'Led and coached the sales team, guiding customer communication, relationship management and negotiation.',
+                            'Analyzed market trends, competitor activity and customer needs to identify commercial opportunities and inform customer segmentation.',
+                            'Reviewed sales data and translated market observations into inputs for pricing and sales planning.'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: 'Syria',
+                        company: 'Mahrous Institute for Trading',
+                        role: 'Logistics Assistant',
+                        location: 'Damascus, Syria',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: 'Cross-Border Logistics · Import/Export Docs',
+                        bullets: [
+                            'Researched suppliers and coordinated shipment requirements for cross-border orders.',
+                            'Followed up on orders and tracked international deliveries, communicating with suppliers about shipment status.',
+                            'Prepared invoices and maintained transaction, financial and administrative records for import and export documentation.'
+                        ]
+                    }
+                ],
+
+                skillsCommercial: [
+                    'Localized Marketing',
+                    'Customer Feedback Analysis',
+                    'Competitor Research',
+                    'Sales Planning',
+                    'Client Relations',
+                    'Cross-Cultural Communication',
+                    'Team Coordination'
+                ],
+                skillsTraining: [
+                    'Excel-Based Data Analysis',
+                    'Business and Advanced Excel Certification',
+                    '90 Hours of PMP Training'
+                ]
+            },
+
+            ar: {
+                dir: 'rtl',
+                htmlLang: 'ar',
+                pageTitle: 'علاء الرفاعي | عمليات الأعمال والأسواق الدولية',
+                nav_subtitle: 'عمليات الأعمال والأسواق الدولية',
+                nav_languages: 'الميزة اللغوية',
+                nav_footprint: 'الحضور الدولي',
+                nav_achievements: 'أبرز الإنجازات',
+                nav_experience: 'الخبرات المهنية',
+                nav_education: 'التعليم والمهارات',
+                nav_contact: 'تواصل معي',
+
+                hero_badge: 'متاح لفرص الأعمال الدولية وعمليات الأسواق بين الشرق الأوسط والصين',
+                hero_headline: 'جسر تجاري وتشغيلي يربط أسواق الصين وتركيا والشرق الأوسط',
+                hero_summary: 'متخصص في العمليات التجارية والأعمال الدولية، حاصل على درجة الماجستير في التجارة الدولية، مع خبرة عملية ميدانية في الصين وتركيا وسوريا. قاد مبادرات التسويق المحلي، وفرق المبيعات، وتوسع الفروع، معتمداً على ملاحظات العملاء وتحليل السوق لتوجيه القرارات التجارية.',
+                location_text: 'بكين / شنتشن، الصين',
+                hero_lang_inline: 'العربية (لغة أم) · الإنجليزية (إتقان مهني كامل) · الصينية (متوسط)',
+                cta_contact: 'تواصل معي',
+                cta_print: 'طباعة / حفظ PDF',
+                cta_trilingual: 'استكشف الميزة الثلاثية اللغات',
+
+                corridor_kicker: 'الممر التجاري العابر للحدود',
+                corridor_title: 'سوريا ↔ تركيا ↔ الصين',
+                corridor_hint: 'اضغط على النقاط للاستكشاف',
+                corridor_more: 'عرض تفاصيل السوق',
+                hub_china_short: 'الصين',
+                hub_turkiye_short: 'تركيا',
+                hub_syria_short: 'سوريا',
+
+                metric_1_val: '3 أسواق',
+                metric_1_title: 'خبرة ميدانية دولية',
+                metric_1_sub: 'الصين · تركيا · سوريا',
+                metric_2_val: '3 لغات',
+                metric_2_title: 'ميزة تواصل ثلاثية',
+                metric_2_sub: 'العربية · الإنجليزية · الصينية',
+                metric_3_title: 'تحسن رضا العملاء',
+                metric_3_sub: 'تطوير الخدمة والقائمة والعمليات في BRBR',
+                metric_4_val: 'ماجستير اقتصاد',
+                metric_4_title: 'التجارة الدولية',
+                metric_4_sub: 'جامعة بكين للعلوم والتكنولوجيا',
+
+                lang_sec_kicker: 'الميزة التنافسية الأساسية',
+                lang_sec_title: 'الإتقان الثلاثي اللغات والقيادة عبر الثقافات',
+                lang_sec_desc: 'يتجاوز التواصل باللغات العربية والإنجليزية والصينية حدود الترجمة ليكون أداة عملية لبناء الثقة التجارية وتنفيذ التوطين والتنسيق الفعّال بين الفرق الصينية والأسواق الدولية. يمكنك تجربة تبديل لغة الموقع بالكامل أدناه.',
+                proficiency_label: 'مستوى الإتقان التجاري',
+                lang_ar_level: 'اللغة الأم · Native',
+                lang_ar_name: 'اللغة العربية',
+                lang_ar_desc: 'فهم أصيل لثقافة الأعمال في الشرق الأوسط وشمال أفريقيا، والقدرة على التفاوض التجاري، وفهم سلوك المستهلك، وتوطين العلامات التجارية بدقة.',
+                btn_preview_ar: 'أنت تتصفح الموقع بالعربية حالياً',
+                lang_en_level: 'إتقان مهني كامل · Full Professional',
+                lang_en_name: 'اللغة الإنجليزية',
+                lang_en_desc: 'إدارة عمليات التجارة الدولية، وتخطيط المبيعات العابرة للحدود، وتحليل المنافسين، وإعداد التقارير الإدارية، وبناء علاقات العملاء العالميين.',
+                btn_preview_en: 'معاينة الموقع باللغة الإنجليزية',
+                lang_zh_level: 'مستوى متوسط · Intermediate',
+                lang_zh_name: 'اللغة الصينية (الماندرين)',
+                lang_zh_desc: 'التنفيذ الميداني المباشر في بكين وشنتشن، والتواصل مع الموردين المحليين، وتنسيق الحملات عبر المنصات المحلية، وقيادة الفرق متعددة الثقافات.',
+                btn_preview_zh: 'معاينة الموقع باللغة الصينية',
+
+                fp_kicker: 'خبرة تشغيلية متعددة الأسواق',
+                fp_title: 'الحضور الدولي والقدرات التجارية الأساسية',
+                hub_tab_china: 'الصين · بكين وشنتشن',
+                hub_tab_turkiye: 'تركيا · إسطنبول',
+                hub_tab_syria: 'سوريا · دمشق',
+                hub_roles_label: 'الأدوار القيادية والخلفية الأكاديمية',
+                hub_deliverables_label: 'نطاق التشغيل والقيمة المنجزة',
+
+                cap_1_title: 'دخول الأسواق والتوطين',
+                cap_1_desc: 'تنسيق أبحاث السوق المحلية والتوظيف والموردين وإطلاق الفروع الجديدة، مع تكييف المنتجات والحملات لتلائم تفضيلات العملاء المحليين مع الحفاظ على هوية العلامة.',
+                cap_2_title: 'تخطيط المبيعات وتحليل المنافسين',
+                cap_2_desc: 'قيادة وتدريب فرق المبيعات في التفاوض وإدارة علاقات العملاء، وتحويل بيانات المبيعات ورصد المنافسين إلى قرارات لتقسيم العملاء والتسعير.',
+                cap_3_title: 'سلاسل الإمداد والتنسيق بين الأقسام',
+                cap_3_desc: 'خبرة عملية في البحث عن الموردين وتتبع الشحنات الدولية وتوثيق الاستيراد والتصدير، وربط فرق المبيعات واللوجستيات والمالية لضمان انسيابية العمل.',
+                cap_4_title: 'العمليات القائمة على البيانات وملاحظات العملاء',
+                cap_4_desc: 'جمع وتحليل آراء العملاء عبر المنصات الرقمية ووسائل التواصل والمتجر، مدعوماً بتحليل البيانات عبر Excel لتحقيق تحسينات ملموسة في الأداء والخدمة.',
+
+                ach_kicker: 'نتائج تجارية موثّقة',
+                ach_title: 'أبرز الإنجازات المهنية',
+                ach_1_tag: 'توسع من الصفر (0 → 1)',
+                ach_1_title: 'قيادة توسع علامة BRBR من بكين إلى شنتشن',
+                ach_1_desc: 'قيادة مشروع توسع مطعم BRBR السوري من بكين إلى شنتشن، بما يشمل تنسيق أبحاث السوق المحلية، والتوظيف، والتعاقد مع الموردين، وإطلاق الفرع الجديد بنجاح.',
+                ach_1_pill_1: 'أبحاث السوق',
+                ach_1_pill_2: 'التوظيف',
+                ach_1_pill_3: 'الموردون',
+                ach_1_pill_4: 'إطلاق الفرع',
+                ach_2_tag: 'نمو تجربة ورضا العملاء',
+                ach_2_title: 'رفع تقييم رضا العملاء بشكل ملموس',
+                ach_2_desc: 'جمع ملاحظات العملاء من منصات الطعام ووسائل التواصل الاجتماعي والتفاعل داخل الفرع، وترجمتها إلى تحسينات في الخدمة والقائمة والعمليات، ما رفع التقييم من 4.1 إلى 4.6.',
+                ach_2_before: 'التقييم قبل التحسين',
+                ach_2_after: 'التقييم بعد التحسين (+0.5)',
+
+                exp_kicker: 'المسيرة المهنية',
+                exp_title: 'الخبرات العملية الدولية',
+                filter_all: 'جميع الأسواق (4)',
+                filter_china: 'الصين',
+                filter_turkiye: 'تركيا',
+                filter_syria: 'سوريا',
+
+                edu_kicker: 'الأساس الأكاديمي والأدوات المهنية',
+                edu_title: 'التعليم، الشهادات والمهارات',
+                edu_sub_academic: 'التحصيل الأكاديمي',
+                edu_1_degree_tag: 'ماجستير في الاقتصاد',
+                edu_1_school: 'جامعة بكين للعلوم والتكنولوجيا (USTB)',
+                edu_1_major: 'التجارة الدولية (International Trade)',
+                edu_1_loc: 'بكين، الصين',
+                edu_2_degree_tag: 'بكالوريوس في الاقتصاد',
+                edu_2_school: 'جامعة دمشق (Damascus University)',
+                edu_2_major: 'المصارف والتأمين (Banking and Insurance)',
+                edu_2_loc: 'دمشق، سوريا',
+                edu_sub_skills: 'المهارات والتدريب المهني',
+                skills_group_1: 'المهارات التجارية والتواصل عبر الثقافات',
+                skills_group_2: 'تحليل البيانات وإدارة المشاريع',
+
+                contact_loc_badge: 'مقيم في الصين: بكين / شنتشن',
+                contact_title: 'لنتواصل حول فرص الأعمال الدولية وعمليات الأسواق',
+                contact_desc: 'إذا كنتم تبحثون عن كفاءة تجارية ثلاثية اللغات تجمع بين فهم أسواق الشرق الأوسط وتركيا والتنفيذ الميداني في الصين، يسعدني التواصل المباشر معكم.',
+                contact_phone_label: 'رقم الهاتف',
+                contact_email_label: 'البريد الإلكتروني',
+                btn_copy: 'نسخ',
+                btn_send_email: 'إرسال بريد إلكتروني',
+                footer_note: 'ملف مهني في عمليات الأعمال والأسواق الدولية · يدعم العربية / English / 中文',
+
+                toast_copied_phone: 'تم نسخ رقم الهاتف: +86 182 1030 1565',
+                toast_copied_email: 'تم نسخ البريد الإلكتروني: alaaalrefai9557@hotmail.com',
+                toast_lang_switched: 'تم التبديل إلى اللغة العربية',
+
+                hubs: {
+                    china: {
+                        country: 'الصين · CHINA',
+                        years: '2019–2020 و 2023–الآن',
+                        badge: 'المركز الرئيسي · بكين وشنتشن',
+                        heading: 'توسع الفروع من الصفر، التسويق المحلي، وقيادة الفرق متعددة الثقافات',
+                        role: 'المدير العام في BRBR Syrian Restaurant · ماجستير التجارة الدولية من جامعة USTB',
+                        summary: 'عمل ميداني في بكين وشنتشن يجمع بين التأهيل الأكاديمي المتخصص في التجارة الدولية والتنفيذ المباشر في منظومة التسويق وسلاسل الإمداد الصينية.',
+                        points: [
+                            'قيادة توسع علامة BRBR من بكين إلى شنتشن وتنسيق أبحاث السوق المحلية والتوظيف والموردين وإطلاق الفرع.',
+                            'تخطيط وتنفيذ حملات تسويق محلية عبر منصات الطعام ووسائل التواصل الاجتماعي وقنوات المجتمع المحلي.',
+                            'تكييف قائمة فرع شنتشن لتناسب تفضيلات العملاء والمنافسة المحلية مع الحفاظ على الهوية السورية للعلامة.',
+                            'إدارة فريق متعدد الثقافات وضمان استقرار الخدمة والإمداد، ما رفع تقييم رضا العملاء من 4.1 إلى 4.6.',
+                            'إتمام درجة الماجستير في الاقتصاد تخصص التجارة الدولية من جامعة بكين للعلوم والتكنولوجيا.'
+                        ]
+                    },
+                    turkiye: {
+                        country: 'تركيا · TÜRKIYE',
+                        years: 'يناير 2021 – أغسطس 2023',
+                        badge: 'محور التجارة الإقليمي · إسطنبول',
+                        heading: 'قيادة فرق المبيعات، تقسيم السوق والتسعير، وتنسيق العمليات بين الأقسام',
+                        role: 'مدير إداري ومدير مبيعات · FOI Istanbul Dis Ticaret',
+                        summary: 'تدرّج بين قيادة المبيعات والإدارة التشغيلية في إسطنبول، مما أتاح ربط الأهداف التجارية بالتنفيذ اللوجستي والمالي اليومي.',
+                        points: [
+                            'قيادة وتدريب فريق المبيعات في التواصل مع العملاء وإدارة العلاقات والتفاوض التجاري.',
+                            'تحليل اتجاهات السوق ونشاط المنافسين واحتياجات العملاء لاكتشاف الفرص التجارية وتقسيم العملاء.',
+                            'مراجعة بيانات المبيعات وتحويل الملاحظات السوقية إلى مدخلات لقرارات التسعير وتخطيط المبيعات.',
+                            'تنسيق العمليات الإدارية وربط فرق المبيعات واللوجستيات والمالية للحفاظ على انسيابية العمل اليومي.',
+                            'تطوير التوثيق الداخلي وسير العمل وتوزيع المهام، وتقديم تدريبات للموظفين حول المنتجات والتواصل.'
+                        ]
+                    },
+                    syria: {
+                        country: 'سوريا · SYRIA',
+                        years: '2012 – 2018',
+                        badge: 'نقطة الانطلاق · دمشق',
+                        heading: 'البحث عن الموردين، تتبع الشحنات الدولية، وتوثيق عمليات الاستيراد والتصدير',
+                        role: 'مساعد لوجستيات في Mahrous Institute for Trading · بكالوريوس اقتصاد من جامعة دمشق',
+                        summary: 'تأسيس قاعدة مهنية وأكاديمية متينة في دمشق في مجال اللوجستيات العابرة للحدود والاقتصاد المصرفي.',
+                        points: [
+                            'البحث عن الموردين وتنسيق متطلبات الشحن للطلبات التجارية العابرة للحدود.',
+                            'متابعة الطلبات وتتبع الشحنات الدولية والتواصل المستمر مع الموردين حول حالة الشحن.',
+                            'إعداد الفواتير وحفظ السجلات المالية والإدارية ومعاملات وثائق الاستيراد والتصدير.',
+                            'الحصول على درجة البكالوريوس في الاقتصاد تخصص المصارف والتأمين من جامعة دمشق.'
+                        ]
+                    }
+                },
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: 'الصين',
+                        company: 'BRBR Syrian Restaurant',
+                        role: 'المدير العام (General Manager)',
+                        location: 'بكين وشنتشن، الصين',
+                        period: 'Oct 2025 – Present',
+                        highlight: 'تحسن التقييم 4.1 → 4.6 · توسع بكين ← شنتشن',
+                        bullets: [
+                            'قيادة توسع علامة مطعم سوري من بكين إلى شنتشن، مع تنسيق أبحاث السوق المحلية والتوظيف والموردين وإطلاق الفرع الجديد.',
+                            'تخطيط وتنفيذ حملات تسويق محلية عبر منصات الطعام ووسائل التواصل الاجتماعي وقنوات المجتمع المحلي لتعزيز الظهور واستقطاب العملاء.',
+                            'جمع الملاحظات من المنصات الإلكترونية ووسائل التواصل الاجتماعي والتفاعل داخل الفرع، وتحويل القضايا والتفضيلات المتكررة إلى تحسينات في الخدمة والقائمة والعروض.',
+                            'تكييف قائمة فرع شنتشن بما يتماشى مع تفضيلات العملاء والمشهد التنافسي مع الحفاظ على الهوية السورية للعلامة التجارية.',
+                            'إدارة فريق متعدد الثقافات وتنسيق جودة الخدمة واستمرارية التوريد؛ مما أدى إلى تحسن تقييم رضا العملاء من 4.1 إلى 4.6.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'تركيا',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'المدير الإداري (Administrative Manager)',
+                        location: 'إسطنبول، تركيا',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: 'تنسيق الأقسام · تطوير سير العمل والتدريب',
+                        bullets: [
+                            'تنسيق العمليات الإدارية وربط فرق المبيعات واللوجستيات والمالية لضمان استمرارية العمل اليومي بكفاءة.',
+                            'تحسين التوثيق الداخلي وسير العمل وتوزيع المهام، ودعم شؤون التوظيف والإدارة المالية.',
+                            'تقديم تدريبات للموظفين حول المعرفة بالمنتجات ومهارات التواصل لضمان أداء متسق للفريق.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'تركيا',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'مدير المبيعات (Sales Manager)',
+                        location: 'إسطنبول، تركيا',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: 'قيادة المبيعات · تحليل السوق والتسعير',
+                        bullets: [
+                            'قيادة وتدريب فريق المبيعات وتوجيههم في التواصل مع العملاء وإدارة العلاقات والتفاوض.',
+                            'تحليل اتجاهات السوق ونشاط المنافسين واحتياجات العملاء لتحديد الفرص التجارية وتوجيه تقسيم العملاء.',
+                            'مراجعة بيانات المبيعات وتحويل الملاحظات السوقية إلى مدخلات لعمليات التسعير وتخطيط المبيعات.'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: 'سوريا',
+                        company: 'Mahrous Institute for Trading',
+                        role: 'مساعد لوجستيات (Logistics Assistant)',
+                        location: 'دمشق، سوريا',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: 'اللوجستيات الدولية · وثائق الاستيراد والتصدير',
+                        bullets: [
+                            'البحث عن الموردين وتنسيق متطلبات الشحن للطلبات العابرة للحدود.',
+                            'متابعة الطلبات وتتبع الشحنات الدولية والتواصل مع الموردين بشأن حالة الشحن.',
+                            'إعداد الفواتير وصيانة السجلات التجارية والمالية والإدارية الخاصة بوثائق الاستيراد والتصدير.'
+                        ]
+                    }
+                ],
+
+                skillsCommercial: [
+                    'التسويق المحلي',
+                    'تحليل ملاحظات العملاء',
+                    'أبحاث المنافسين',
+                    'تخطيط المبيعات',
+                    'علاقات العملاء',
+                    'التواصل عبر الثقافات',
+                    'تنسيق وإدارة الفرق'
+                ],
+                skillsTraining: [
+                    'تحليل البيانات باستخدام Excel',
+                    'شهادة Excel للأعمال والمستوى المتقدم (Business & Advanced Excel)',
+                    '90 ساعة تدريبية في إدارة المشاريع الاحترافية (PMP)'
+                ]
+            }
+        };
+
+        // Application State
+        let currentLang = 'zh';
+        let currentCorridorHub = 'china';
+        let currentFootprintHub = 'china';
+        let currentExpFilter = 'all';
+
+        /**
+         * Switches the entire page between Chinese ('zh'), English ('en'), and Arabic ('ar').
+         * Automatically updates HTML dir (LTR/RTL), lang attribute, title, and re-renders dynamic sections.
+         */
+        function setLanguage(lang, silent = false) {
+            try {
+                if (!I18N[lang]) return;
+                currentLang = lang;
+                const dict = I18N[lang];
+
+                // Update document direction & language metadata
+                document.documentElement.setAttribute('dir', dict.dir);
+                document.documentElement.setAttribute('lang', dict.htmlLang);
+                document.title = dict.pageTitle;
+
+                // Update active toggle pill styling
+                document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+                    const isActive = btn.getAttribute('data-lang-btn') === lang;
+                    btn.className = isActive
+                        ? 'lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-bold rounded-lg transition-all cursor-pointer bg-navy-900 text-white shadow-sm' + (btn.getAttribute('data-lang-btn') === 'ar' ? ' font-arabic' : '')
+                        : 'lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer text-slate-600 hover:text-navy-900 hover:bg-white/70' + (btn.getAttribute('data-lang-btn') === 'ar' ? ' font-arabic' : '');
+                });
+
+                // Translate all static data-i18n nodes
+                document.querySelectorAll('[data-i18n]').forEach((el) => {
+                    const key = el.getAttribute('data-i18n');
+                    if (dict[key] !== undefined) {
+                        el.textContent = dict[key];
+                    }
+                });
+
+                // Re-render all interactive/dynamic sections in the chosen language
+                renderCorridorPreview();
+                renderFootprintHub();
+                renderExperienceTimeline();
+                renderSkillsAndTraining();
+
+                if (!silent) {
+                    showToast(dict.toast_lang_switched, 'info');
+                }
+            } catch (err) {
+                console.error('Language switch error:', err);
+            }
+        }
+
+        /**
+         * Hero Interactive Corridor Pin Selector
+         */
+        function selectCorridorPin(hubKey) {
+            currentCorridorHub = hubKey;
+            renderCorridorPreview();
+        }
+
+        function renderCorridorPreview() {
+            const hub = I18N[currentLang].hubs[currentCorridorHub];
+            if (!hub) return;
+
+            document.getElementById('corridor-country').textContent = hub.country;
+            document.getElementById('corridor-years').textContent = hub.years;
+            document.getElementById('corridor-role').textContent = hub.role;
+            document.getElementById('corridor-desc').textContent = hub.summary;
+
+            // Update mini pin switcher buttons inside corridor card
+            document.querySelectorAll('[data-pin-tab]').forEach((btn) => {
+                const active = btn.getAttribute('data-pin-tab') === currentCorridorHub;
+                btn.className = active
+                    ? 'pin-tab px-2.5 py-1 rounded-md text-[11px] font-bold transition-colors cursor-pointer bg-teal-600 text-white'
+                    : 'pin-tab px-2.5 py-1 rounded-md text-[11px] font-semibold transition-colors cursor-pointer bg-navy-900 text-slate-300 hover:text-white';
+            });
+        }
+
+        function syncFootprintFromCorridor() {
+            selectFootprintHub(currentCorridorHub);
+        }
+
+        /**
+         * Overseas Footprint 3-Hub Switcher
+         */
+        function selectFootprintHub(hubKey) {
+            currentFootprintHub = hubKey;
+            renderFootprintHub();
+        }
+
+        function renderFootprintHub() {
+            const hub = I18N[currentLang].hubs[currentFootprintHub];
+            if (!hub) return;
+
+            // Update Tab Styling
+            document.querySelectorAll('[data-hub-btn]').forEach((btn) => {
+                const active = btn.getAttribute('data-hub-btn') === currentFootprintHub;
+                btn.className = active
+                    ? 'hub-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer bg-navy-900 text-white shadow-sm'
+                    : 'hub-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer text-slate-600 hover:text-navy-900 hover:bg-slate-100';
+            });
+
+            document.getElementById('hub-badge').textContent = hub.badge;
+            document.getElementById('hub-period').textContent = hub.years;
+            document.getElementById('hub-heading').textContent = hub.heading;
+            document.getElementById('hub-summary').textContent = hub.summary;
+            document.getElementById('hub-roles').textContent = hub.role;
+
+            const pointsList = document.getElementById('hub-points');
+            pointsList.innerHTML = hub.points.map((point) => `
+                <li class="flex items-start gap-2.5 leading-relaxed">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0"></span>
+                    <span>${escapeHtml(point)}</span>
+                </li>
+            `).join('');
+        }
+
+        /**
+         * Filterable Experience Timeline
+         */
+        function filterExperience(country) {
+            currentExpFilter = country;
+            renderExperienceTimeline();
+        }
+
+        function renderExperienceTimeline() {
+            const dict = I18N[currentLang];
+
+            // Update filter button styles
+            document.querySelectorAll('[data-exp-filter]').forEach((btn) => {
+                const active = btn.getAttribute('data-exp-filter') === currentExpFilter;
+                btn.className = active
+                    ? 'exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer bg-navy-900 text-white border-navy-900 shadow-sm'
+                    : 'exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer bg-white text-slate-600 border-slate-200 hover:border-teal-400 hover:text-navy-900';
+            });
+
+            const filtered = currentExpFilter === 'all'
+                ? dict.experiences
+                : dict.experiences.filter((item) => item.country === currentExpFilter);
+
+            const container = document.getElementById('experience-list');
+            container.innerHTML = filtered.map((exp, idx) => {
+                const accentDot = exp.country === 'china'
+                    ? 'bg-teal-600 ring-teal-100'
+                    : exp.country === 'turkiye'
+                        ? 'bg-navy-900 ring-slate-200'
+                        : 'bg-amber-600 ring-amber-100';
+
+                const badgeColors = exp.country === 'china'
+                    ? 'bg-teal-50 text-teal-800 border-teal-200'
+                    : exp.country === 'turkiye'
+                        ? 'bg-slate-100 text-navy-900 border-slate-200'
+                        : 'bg-amber-50 text-amber-800 border-amber-200';
+
+                return `
+                    <article class="relative ps-7 sm:ps-9">
+                        <!-- Timeline Node Dot -->
+                        <span class="absolute -start-[9px] top-6 w-4 h-4 rounded-full ${accentDot} ring-4"></span>
+
+                        <div class="bg-white rounded-2xl p-5 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all">
+                            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 mb-3">
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold border ${badgeColors}">${escapeHtml(exp.countryLabel)}</span>
+                                        <span class="text-xs font-semibold text-amber-700">${escapeHtml(exp.highlight)}</span>
+                                    </div>
+                                    <h3 class="text-lg sm:text-xl font-extrabold text-navy-900">${escapeHtml(exp.role)}</h3>
+                                    <div class="text-sm sm:text-base font-bold text-teal-800 mt-0.5">${escapeHtml(exp.company)}</div>
+                                </div>
+
+                                <div class="flex flex-wrap sm:flex-col sm:items-end gap-1.5 text-xs font-semibold text-slate-500 shrink-0">
+                                    <span dir="ltr" class="px-3 py-1 rounded-lg bg-slate-100 text-navy-900 border border-slate-200/80">${escapeHtml(exp.period)}</span>
+                                    <span class="inline-flex items-center gap-1 text-slate-500">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        </svg>
+                                        ${escapeHtml(exp.location)}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed pt-3 border-t border-slate-100">
+                                ${exp.bullets.map((b) => `
+                                    <li class="flex items-start gap-2.5">
+                                        <span class="mt-2 w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0"></span>
+                                        <span>${escapeHtml(b)}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Renders Commercial Skills Pills and Training Certifications
+         */
+        function renderSkillsAndTraining() {
+            const dict = I18N[currentLang];
+
+            document.getElementById('skills-commercial').innerHTML = dict.skillsCommercial.map((skill) => `
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs sm:text-sm font-semibold shadow-sm">
+                    ${escapeHtml(skill)}
+                </span>
+            `).join('');
+
+            document.getElementById('skills-training').innerHTML = dict.skillsTraining.map((item) => `
+                <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-teal-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span class="font-medium text-slate-800">${escapeHtml(item)}</span>
+                </li>
+            `).join('');
+        }
+
+        /**
+         * Safe Clipboard Copy using document.execCommand('copy') for iframe compatibility
+         */
+        function copyToClipboard(text, type) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.top = '-9999px';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                textarea.setSelectionRange(0, 99999);
+                const successful = document.execCommand('copy');
+                document.body.removeChild(textarea);
+
+                const dict = I18N[currentLang];
+                if (successful) {
+                    const msg = type === 'phone' ? dict.toast_copied_phone : dict.toast_copied_email;
+                    showToast(msg, 'success');
+                } else {
+                    showToast(text, 'info');
+                }
+            } catch (err) {
+                console.error('Copy failed:', err);
+                showToast(text, 'info');
+            }
+        }
+
+        /**
+         * Non-blocking Toast Notification (replaces alert())
+         */
+        function showToast(message, variant = 'success') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            const bg = variant === 'success' ? 'bg-teal-800 border-teal-600' : 'bg-navy-900 border-slate-700';
+            toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl ${bg} text-white text-xs sm:text-sm font-semibold shadow-xl border transition-all duration-300 opacity-0 translate-y-2`;
+            toast.innerHTML = `
+                <svg class="w-4 h-4 text-teal-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>${escapeHtml(message)}</span>
+            `;
+
+            container.appendChild(toast);
+            requestAnimationFrame(() => {
+                toast.classList.remove('opacity-0', 'translate-y-2');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 2600);
+        }
+
+        /**
+         * Mobile Menu Controls
+         */
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.add('hidden');
+        }
+
+        /**
+         * Basic HTML escaping helper for safe dynamic rendering
+         */
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        /**
+         * IntersectionObserver for smooth fade-in scroll reveals
+         */
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                reveals.forEach((el) => el.classList.add('visible'));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+            reveals.forEach((el) => observer.observe(el));
+        }
+
+        // Initialize Page on DOM Ready
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage('zh', true);
+            initScrollReveal();
+        });
+    </script>
+</body>
+</html>
